@@ -3,7 +3,19 @@ This plugin/package is being deprecated in favour of a more powerful combined in
 Follow this guide to replace your old package with the new one and start inspecting your local data!
 
 ## Changes to your flutter code:
- 
+
+### Replace in your pubspec.yaml
+```yaml
+dependencies:
+  drift_inspector: ^1.0.0
+```
+with:
+```yaml
+dependencies:
+  storage_inspector: ^0.1.6
+  drift_local_storage_inspector: ^0.1.6
+```
+
 ### Replace
 ```dart
 final driftInspectorBuilder = DriftInspectorBuilder()
